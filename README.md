@@ -1,5 +1,7 @@
 # The Suspect, Unbothered
 
+[![make.fun](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8.svg)](https://make.fun/bounty/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8)
+
 ![rank](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/gunawanp-ux/proud-cat-crime-20261225/rank.svg)
 ![reward](https://make.fun/badge/u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8/gunawanp-ux/proud-cat-crime-20261225/reward.svg)
 
